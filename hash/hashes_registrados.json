@@ -1,0 +1,17 @@
+{
+    "informe.txt": {
+        "sha256": "42b6a965ee15e622b16e8851a143b92c5b42e27bf7803ee6b87c02c71224dd7b",
+        "md5": "3a1a9d14f31d68bab4112ce7aeb170ba",
+        "fecha": "2026-05-17T16:13:45.759709"
+    },
+    "config.cfg": {
+        "sha256": "0a151fbe8fb577d5f7c2c4da3109d24c7c7fba5aa14c9467d9e31cb6ff1cf462",
+        "md5": "600a1734f71f64dbee0e125d1432a152",
+        "fecha": "2026-05-17T16:13:45.759814"
+    },
+    "credenciales.txt": {
+        "sha256": "e2e2d8789730ccfa5420f27990c7bda4787a518610e600d000ea1f363b743a1b",
+        "md5": "63c3e6115f8feb95caa89825b03225d0",
+        "fecha": "2026-05-17T16:13:45.759896"
+    }
+}

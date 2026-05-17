@@ -1,0 +1,4 @@
+Usuario: admin
+Contraseña: S3cur3P@ss123
+Servidor: 192.168.1.100
+Base de datos: produccion_db
